@@ -8,10 +8,10 @@
 
 <img src="docs/images/ansv_logo.png" alt="ANSV Official Logo" width="128" />
 
-# ⚡ ANSV Coil-Architect Pro 2027 | Micro Coil Design & Simulation Workstation
-### Specialized Micro Coil Geometry Design, Electro-Thermal Simulation & DFM Verification Workstation for Micro Actuators, VCM, LRA & Precision Solenoids (2027 Edition)
+# ⚡ ANSV Coil-Architect Pro | Micro Coil Design & Simulation Workstation
+### Specialized Micro Coil Geometry Design, Electro-Thermal Simulation & DFM Verification Workstation for Micro Actuators, VCM, LRA & Precision Solenoids (2027 · Build 20261102B1)
 
-[![Release](https://img.shields.io/badge/Release-2027-0284C7?style=flat-square&logo=github)](https://github.com/tonychen5577-tech/coil-architect/releases)
+[![Release](https://img.shields.io/badge/Release-2027--20261102B1-0284C7?style=flat-square&logo=github)](https://github.com/tonychen5577-tech/coil-architect/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0284C7?style=flat-square&logo=windows)](https://github.com/tonychen5577-tech/coil-architect)
 [![License](https://img.shields.io/badge/License-Commercial%20%2F%20Free%20Evaluation-059669?style=flat-square)](https://github.com/tonychen5577-tech/coil-architect)
 [![Core](https://img.shields.io/badge/Core-C%2B%2B%20%2F%20Cython%20Native-334155?style=flat-square)](https://github.com/tonychen5577-tech/coil-architect)
@@ -21,7 +21,7 @@
   <b>No heavy general-purpose FEA overhead — Dedicated strictly to micro coil physics: enter physical envelope constraints and target resistance to analytically solve optimal winding configurations in milliseconds.</b>
 </p>
 
-[📥 Download & Quick Start](#-download--quick-start) • [💡 Why Coil-Architect Pro?](#-why-coil-architect-pro-engineering-pain-points) • [📁 Proprietary .ansvcoil Project Format](#-proprietary-ansvcoil-project-files) • [⚡ Key Features](#-key-features) • [🌐 Bilingual Switcher](#-bilingual-switcher-chinese--english) • [🌀 Supported 4 Coil Topologies](#-supported-4-industrial-micro-coil-topologies) • [🔑 Licensing & Services](#-commercial-licensing--engineering-services) • [📬 Contact Us](#-technical-support--contact-channels)
+[📥 Download & Quick Start](#-download--quick-start) • [💡 Why Coil-Architect Pro?](#-why-coil-architect-pro-engineering-pain-points) • [📁 Proprietary .ansvcoil Project Format](#-proprietary-ansvcoil-project-files) • [⚡ Key Features](#-key-features) • [🤝 Industry Partner](#-industry-partner--acknowledgements) • [🌐 Bilingual Switcher](#-bilingual-switcher-chinese--english) • [🌀 Supported 4 Coil Topologies](#-supported-4-industrial-micro-coil-topologies) • [🔑 Licensing & Services](#-commercial-licensing--engineering-services) • [📬 Contact Us](#-technical-support--contact-channels)
 
 </div>
 
@@ -62,11 +62,11 @@ To eliminate lost parameters, version confusion, and handover discrepancies, Coi
 
 ### 1. One-Click Parameter Preservation
 Clicking **[💾 Save Case]** packages all current workstation state parameters into a single `.ansvcoil` file:
-- **Project Code & Name** (e.g., `Coli-Architect` or custom enterprise case numbers);
+- **Project Code & Name** (e.g., `Coil-Architect` or custom enterprise case numbers);
 - **Coil Topology Selection** (Octagonal, Racetrack, Circular Ring, Arbitrary Contour);
 - **Complete Geometric Dimension Chains** (Inner Length, Inner Width, Flat/Corner Spans, Corner Fillet Radii, Expanded Perimeter);
-- **Winding Process Parameters** (Bare Conductor Diameter $d$, Insulated Outer Diameter $D$, Radial Layer Count $I$, Turns per Layer $J$, HCP vs. Square packing, tension elongation coefficient $\eta$, copper grade conductivity);
-- **Operating & Ambient Conditions** (Ambient temperature $T_{\text{amb}}$, test drive current $I_{\text{drive}}$, convective heat transfer coefficient $h$);
+- **Winding Process Parameters** (Bare Conductor Diameter d, Insulated Outer Diameter D, Radial Layer Count I, Turns per Layer J, HCP vs. Square packing, tension elongation coefficient η, copper grade conductivity);
+- **Operating & Ambient Conditions** (Ambient temperature T_amb, test drive current I_drive, convective heat transfer coefficient h);
 - **DFM Clearances & Safety Limits** (Envelope max length, width, height, terminal voltage cap, insulation thermal class).
 
 ### 2. Instant Case Recall & Backward Compatibility
@@ -86,12 +86,12 @@ Instead of ambiguous screenshots, teams share compact `.ansvcoil` project files 
 ## ⚡ Key Features
 
 ### 1. Millisecond Closed-Form Analytical Inverse Solver
-The solver kernel is built upon closed-form analytical geometric integration and multi-physics equilibrium equations, bypassing time-consuming 3D finite element mesh generation. Modifying conductor wire gauge, layer counts, or tension coefficients updates all outputs (effective turns $N$, 3D bounding envelope, cold resistance $R_{20}$, hot steady-state resistance, Wheeler hollow-core inductance, and Joule heating power) in **under 5 milliseconds**.
+The solver kernel is built upon closed-form analytical geometric integration and multi-physics equilibrium equations, bypassing time-consuming 3D finite element mesh generation. Modifying conductor wire gauge, layer counts, or tension coefficients updates all outputs (effective turns N, 3D bounding envelope, cold resistance R₂₀, hot steady-state resistance, Wheeler hollow-core inductance, and Joule heating power) in **under 5 milliseconds**.
 
 ### 2. High-Speed Tension Thinning & Micron-Level Bond Coat Calculations
 - **Plastic Tension Necking Compensation**: High-speed automatic winding tension causes microscopic plastic draw thinning in ultra-fine magnet wire. The solver incorporates tension elongation correction, eliminating theoretical constant-diameter errors and achieving **>99.2% correlation with physical prototypes**;
 - **Microscopic Self-Bonding Fill Factor**: Accurately accounts for enamel insulation and hot-air/alcohol-activated self-bonding adhesive layers, computing Hexagonal Close-Packed (HCP) pure copper cross-sectional space factors and final build thickness;
-- **Coupled Electro-Thermal Temperature Prediction**: Evaluates temperature rise from $20^\circ\text{C}$ room ambient to $70^\circ\text{C} \sim 120^\circ\text{C}$ steady-state operation, preventing thermal resistance drift, force degradation, and insulation breakdown.
+- **Coupled Electro-Thermal Temperature Prediction**: Evaluates temperature rise from 20°C room ambient to 70°C ~ 120°C steady-state operation, preventing thermal resistance drift, force degradation, and insulation breakdown.
 
 ### 3. DFM Assembly Clearances & Multi-Pole Magnet Air Gap Warnings
 - **Dynamic Air Gap Surveillance**: Computes real-time dynamic clearance between the coil outer boundary and adjacent multi-pole permanent magnets;
@@ -105,7 +105,7 @@ The solver kernel is built upon closed-form analytical geometric integration and
 </p>
 
 ### 4. Non-Coplanar Winding Physics & Real Physical Strata Cross-Section
-- **Support for Non-Coplanar & Uneven Layer Turns**: In realistic high-speed winding, wires do not strictly reside on the same layer due to lead-in/out crossovers, layer transition drops, and half-turn offsets. The software fully supports non-coplanar winding calculations to resolve true effective turns, radial wall thickness $E$, outer spans, and DC resistance;
+- **Support for Non-Coplanar & Uneven Layer Turns**: In realistic high-speed winding, wires do not strictly reside on the same layer due to lead-in/out crossovers, layer transition drops, and half-turn offsets. The software fully supports non-coplanar winding calculations to resolve true effective turns, radial wall thickness E, outer spans, and DC resistance;
 - **Real-Time Physical Cross-Section Rendering**: The 2D viewport dynamically renders actual microscopic layer strata, providing clear visualization of inner datum boundaries, outer margins, and lead crossovers.
 
 <p align="center">
@@ -116,8 +116,8 @@ The solver kernel is built upon closed-form analytical geometric integration and
 
 ### 5. Multi-Scheme Review Matrix & Adaptive Report Export
 - **Dual Drawer & Standalone Window Modes**: Operates as a collapsible bottom drawer or detaches into a resizable standalone review matrix window via **[⛶ Pop-out]**, allowing full-screen widescreen evaluation of 8 to 10 competing coil proposals;
-- **Side-by-Side Baseline Comparison**: Click **[📌 Freeze Scheme]** to capture candidate proposals into dedicated comparison columns. Supports one-click parameter recall, designating baseline schemes, and highlighting cell-by-cell delta deviations ($\Delta$);
-- **Project Code Auto-Injection**: Project names (default `Coli-Architect`) are automatically injected into exported Excel and CSV filenames and sheet headers (e.g., `{ProjectID}_Coil_Comparison_Matrix_YYYYMMDD_HHMMSS.xlsx`);
+- **Side-by-Side Baseline Comparison**: Click **[📌 Freeze Scheme]** to capture candidate proposals into dedicated comparison columns. Supports one-click parameter recall, designating baseline schemes, and highlighting cell-by-cell delta deviations (Δ);
+- **Project Code Auto-Injection**: Project names (default `Coil-Architect`) are automatically injected into exported Excel and CSV filenames and sheet headers (e.g., `{ProjectID}_Coil_Comparison_Matrix_YYYYMMDD_HHMMSS.xlsx`);
 - **Dynamic Excel Column Widths**: Exported workbooks dynamically format column widths based on text lengths, providing ready-to-share executive reports without manual cell adjustments.
 
 <p align="center">
@@ -126,7 +126,104 @@ The solver kernel is built upon closed-form analytical geometric integration and
   <em>Figure 4: Horizontal Scheme Comparison & Engineering Review Matrix (Pop-out window mode · Frozen scheme locking · Baseline delta tracking & One-click parameter restoration)</em>
 </p>
 
+### 6. Huaye Industrial Wire Catalog & Oxygen-Free Copper (OFC) Customization
+To seamlessly bridge conceptual coil design with shop-floor manufacturing, Coil-Architect Pro integrates the comprehensive **Huaye Wire Catalog**, featuring a dedicated wide modal picker and synchronized parameter constraints:
+- **Comprehensive 4 Manufacturer Parameters**: Across the 920×580 modal dialog, engineers can inspect nominal bare diameter d (mm), maximum finished outer diameter D_max (mm), 20°C DC resistance R_km (Ω/km), and length-to-weight ratio L_km/kg (km/kg), complete with global wheel scrolling and instant keyword filtering;
+- **3 Native Material Series**:
+  1. **Standard Pure Copper** (69 gauges · Huaye empirical factory baseline for general electromagnetic applications);
+  2. **Custom Oxygen-Free Copper (OFC)** (69 gauges · High-purity annealed state, tailored for ultra-low DCR micro actuators, reaching 101.7% IACS conductivity, reducing resistance by ~0.85% while fully preserving standard drawing dies and outer diameters);
+  3. **15% Copper-Clad Aluminum (CCAW)** (79 gauges · Lightweight empirical specification, reducing moving mass by 59%);
+- **1-Click Seamless Copper Grade Comparison**: Once a Huaye copper wire is active, the conductor grade selector remains open, allowing engineers to toggle between Standard Copper and Custom OFC directly on the main window. This instantly updates coil DCR (e.g. from 7.073 Ω down to 7.013 Ω) and Joule heating without tedious re-customization, backed by active guardrails against incompatible aluminum mold mixing.
+
+### 7. Decoupled Dual-Baseline Weight Model & Huaye Empirical Cured Coating Densities
+In high-precision micro-actuators and audio voice coils, micro-gram enamel film mass dictates the resonant frequency F₀. Coil-Architect Pro eliminates coarse heuristics with a decoupled physics engine:
+- **Factory Metric Audit**: Manufacturer tables (KM/KG) denote **nominal bare conductor weight**, historically omitting insulation mass;
+- **Decoupled Weight Accounting Architecture**: The physics engine computes the bare conductor mass and the micro-scale insulation/bonding coating mass via two independent volumetric integrations, eliminating weight distortions from crude single-density approximations;
+- **Proprietary Multi-Coating Baked Density Engine**: The solver embeds Huaye's empirical baked physical parameters across diverse resin systems (including polyurethane UEW, polyester PEW, polyesterimide EIW, polyamideimide AIW, polyimide PIW, and specialized thermo-bondable adhesives SB). While safeguarding proprietary manufacturing formulations, the system dynamically couples the appropriate physical coefficients to guarantee the highest industry accuracy for moving mass estimation;
+- **Weight Metric Transparency**: Hovering over the Weight card reveals exact breakdowns: Conductor Net Mass, Enamel/Bonding Net Mass, percentage ratios, and true Finished Wire Ratio (Finished KM/KG).
+
+### 8. 1UEW Standard vs. 1UEW-SB Self-Bonding Engineering Guide
+The workstation defaults to Composite Self-Bonding (SB) while allowing flexible toggling, answering critical industry questions regarding diameter build-up and winding methodologies:
+
+| Parameter | 1UEW Standard (+0.003mm OD Build-up) | 1UEW-SB Composite (+0.009mm OD Build-up) |
+| :--- | :--- | :--- |
+| **Micro-Structure** | **Single cross-linked polyurethane enamel (UEW)**, ~1.5μm single-side, smooth and non-sticky. | **Bi-layer concentric composite**: Inner 0.003mm UEW insulation + Outer 0.006mm SB thermo-bondable topcoat. |
+| **Winding Process** | **Requires plastic bobbin (Bobbin-wound)**; unspools if removed from core. | **Bobbinless air-core winding (Free-standing)**; heat-gun (180 ~ 220°C) or alcohol-activated bonding cures into a rigid self-supporting coil. |
+| **Air-Gap Envelope** | Compact cross-section (e.g. Φ0.080mm -> 0.083mm OD), maximum copper fill factor. | Finished OD reaches 0.089mm, increasing wire cross-sectional area by **+15.0%**; requires DFM air-gap clearance validation. |
+| **Mass Contribution** | Thinner coating; enamel accounts for approximately ~1.0% of total coil mass. | Insulation volume nearly triples; effective composite density lifts coating mass to **3.0% ~ 5.0%** (over 10% on ultra-fine wire). |
+| **Thermal Limit** | Determined by base resin class (155°C ~ 180°C). | Governed by outer bondcoat **Re-softening Temperature (130 ~ 170°C)** to avoid delamination under overload currents. |
+| **Applications** | Miniature relays, solenoid valves, bobbined step motors. | **VCM voice coils, haptic LRA actuators, camera OIS/AFM coils, coreless micro-motors.** |
+
+### 9. Extended Industrial Bounds for Cross-Scale Exploration
+To support designs spanning from micro-VCMs to high-power solenoids, parameter boundaries have been significantly broadened:
+- **Axial Turns**: Expanded to **1 ~ 3000 turns**;
+- **Radial Layers**: Expanded to **0.5 ~ 300 layers** (with half-turn lead support);
+- **Bobbin Envelope**: Inner length **0.2 ~ 500 mm**, inner width **0.1 ~ 300 mm**;
+- **Conductor Sizes**: Nominal bare diameter **0.010 ~ 3.500 mm**, maximum OD **0.012 ~ 4.000 mm**;
+- **Rectangular Wire**: Cross-section width **0.020 ~ 15.000 mm**, height **0.020 ~ 10.000 mm**;
+- **Drive Capabilities**: Current up to **20,000 mA (20 A)**, voltage limit **0.1 ~ 120 V**;
+- **UI Ergonomics**: Slider spinbox widths enlarged to comfortably host 4-5 digit turns and high-precision micro-inch decimals without clipping.
+
+### 10. Huaye Flat Wire & Square Wire Industrial Standards Architecture
+To meet the stringent space-filling factor demands of periscope VCMs, high-thrust voice coil actuators, and ultra-thin flat motors, the physics engine features an overhauled standard for shaped wires:
+- **Strict 2D Orthogonal Matrix Packing (N = i × j)**: Replaces invalid hexagonal close-packing (HCP) assumptions for rectangular wire with strict orthogonal grid layouts across radial layers i and axial turns j, achieving sub-micron accuracy for bobbin-less self-bonding slot fill and physical envelope predictions;
+- **Huaye Automated Tiered Corner Radius (R)**:
+  1. **High Aspect Ratio Thin Flat Wire** (W/H ≥ 2.5, e.g., 0.06 × 0.25, 0.08 × 0.35): Narrow edge automatically designated as fully rounded (R = H / 2);
+  2. **Square & Standard Rectangular Wire** (W/H < 2.5, e.g., 0.07 × 0.07 → R = 0.020 mm, 0.45 × 0.45 → R = 0.040 mm): Automatically matches Huaye optimal enamelling corner radius;
+- **<0.020mm Sharp Corner Thinning (Laplace Effect) Breakdown Voltage Derating Warning**:
+  During shaped wire enamelling, when corner radius R < 0.020 mm, Laplace surface tension forces liquid enamel away from corners toward flat surfaces, severely thinning enamel at the 4 corners (down to only 20%~30% nominal thickness) while electric field stress peaks. The engine applies an exact physical derating law:
+  $$
+\text{BDV}_{\text{eff}} = \text{BDV}_{\text{nom}} \times \max\left(0.40, \left(\frac{R}{0.020}\right)^{0.6}\right)
+$$
+  and triggers an active DFM alert to prevent saltwater pinhole leakage and inter-turn dielectric breakdown during mass production;
+- **Dual Bare Core + Enamelled Outer Dimension Inputs**: Direct entry of measured enamelled dimensions with automatic sync when switching from round to square wire;
+- **Axial Solid Stack & Safe Compaction Limits**: Corrects double-height compounding bugs, providing true bare copper and thermal bonding compliance margins;
+- **Rigorous Wheeler Coil Inductance Metric Factor Conversion**: Corrects metric-to-imperial conversion constants (× 0.03937) for multi-layer air-core coils, aligning with standard LCR meter measurements.
+
+<p align="center">
+  <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="Huaye Flat Wire & Square Wire Standards with Corner Thinning Warning" width="95%" />
+  <br>
+  <em>Figure 6: Huaye Shaped Wire Industrial Standards — Orthogonal matrix packing, dual dimension inputs, and active <0.020mm sharp corner thinning breakdown voltage derating warning</em>
+</p>
+
+### 11. Multi-Vendor Custom Wire Catalog & Bi-directional Derivation
+- **Pre-seeded Top Magnet Wire Brands**: Standardized alphabetical pinyin ordering: **Hengya (恒亚电工), Elektrisola (益利素勒), Huaye (中科华冶), Jingwei (中山精微)**;
+- **Complete Factory Specifications**: Vendor, model, spec name, nominal bare diameter, maximum outer diameter, factory meter resistance (Ω/m @ 20°C), breakdown voltage (V), elongation (%), copper conductivity (% IACS), weight ratio (m/kg), density, and process notes;
+- **Bi-directional Electrical Derivation Engine**: Automatically calculates true copper conductivity (% IACS) from factory meter resistance (Ω/m), and vice versa, allowing flexible input and mutual cross-validation;
+- **Full Conformity to GB Metric Standards**: Standardized units across meters (m), millimeters (mm), and kilograms (kg).
+
+<p align="center">
+  <img src="docs/images/custom_wire_catalog_dialog.png" alt="Custom Wire Vendor Catalog Manager" width="95%" />
+  <br>
+  <em>Figure 7: Custom Wire Vendor Catalog Manager — Multi-vendor presets, pinyin indexing, 4-decimal micron precision, and real-time edge cloud sync</em>
+</p>
+
+<p align="center">
+  <img src="docs/images/custom_wire_editor_dialog.png" alt="Custom Wire Editor Dialog" width="60%" />
+  <br>
+  <em>Figure 8: Custom Wire Specification Editor — Metric engineering units and bi-directional derivation between copper conductivity and 5-decimal high-precision meter resistance</em>
+</p>
+
+### 12. Global 4-Decimal Micron & 5-Decimal Resistance Precision Standard
+- **4-Decimal Micron Precision (0.0001 mm / 0.1 µm)**: Eliminates display rounding distortion (e.g. 0.237 mm is no longer rounded to 0.24 mm);
+- **5-Decimal Resistance Precision (0.00001 Ω/m)**: Delivers micro-ohm sensitivity for micro acoustic voice coils and high-current actuators;
+- **High-Resolution Physical Properties**: Conductivity to 0.1% IACS, length-weight ratio to 0.1 m/kg.
+
+### 13. Free Automated Silent Cloud Disaster Recovery Backup & Cross-Device Sync
+- **Zero-Click Silent Auto-Backup**: To protect engineering assets, the software **provides free cloud disaster recovery backup out of the box**. Any addition, modification, clone, import, or deletion automatically triggers a background asynchronous thread syncing to high-availability cloud storage with zero UI latency or blocking;
+- **Startup Auto-Sync & Self-Healing**: Automatically ensures cloud and local libraries are synchronized upon launch;
+- **Dual Protection**: Local snapshot (`cloud_wire_backup.snapshot`) + free secure cloud storage redundancy;
+- **100% Tenant Isolation**: Strict isolation by hardware Machine ID and license token (`user_key`);
+- **Web Admin Management Dashboard (`/admin`)**: Real-time KPI cards and interactive modal inspection of each client's customized wire libraries.
+
+<p align="center">
+  <img src="docs/images/cloud_wire_sync_dialog.png" alt="Cloud Wire Sync & Local Snapshot Dialog" width="60%" />
+  <br>
+  <em>Figure 9: Cloud Disaster Recovery Sync Console — Hardware MID binding, AES-256 transmission encryption, and 1-click cross-computer recovery</em>
+</p>
+
 ---
+
 
 ## 🌐 Bilingual Switcher (Chinese / English)
 
@@ -135,7 +232,7 @@ To facilitate global research collaboration, multinational engineering handovers
 <p align="center">
   <img src="docs/images/verify_main_window_en.png" alt="Coil-Architect Pro English Workstation Interface" width="95%" />
   <br>
-  <em>Figure 6: ANSV Coil-Architect Pro Full English Workstation — Standardized industrial terminology, 16 KPI metric cards, and English engineering report export</em>
+  <em>Figure 10: ANSV Coil-Architect Pro Full English Workstation — Standardized industrial terminology, 16 KPI metric cards, and English engineering report export</em>
 </p>
 
 ### 1. Intuitive Top Toolbar Language Toggle
@@ -145,7 +242,7 @@ To facilitate global research collaboration, multinational engineering handovers
 
 ### 2. Rigorous Professional Industrial Terminology
 - English translations strictly adhere to IEEE, IEC, ASTM, and SolidWorks industrial naming conventions;
-- Standard physical symbols and subscript notations ($R_{20}$, $\mu\text{H}$, $\Omega$, $mm$, $\text{DFM}$, $\text{HCP}$, etc.) are preserved without machine translation ambiguity;
+- Standard physical symbols and subscript notations (R₂₀, µH, Ω, mm, DFM, HCP, etc.) are preserved without machine translation ambiguity;
 - Seamless linkage with licensing & international channels: switching to English automatically sets the licensing wizard to international mode with USD pricing and WhatsApp support.
 
 ### 3. Persistent Local User Preference
@@ -182,7 +279,7 @@ Coil-Architect Pro is engineered as a **completely standalone, green portable de
    Visit the official GitHub Releases page:
    👉 **[Go to GitHub Releases](https://github.com/tonychen5577-tech/coil-architect/releases)**
 2. **Extract**:
-   Download `ANSV_Coil_Architect_Pro_2027_Full.zip` and extract to any folder (e.g., `D:\Coil_Architect_Pro` or Desktop);
+   Download `ANSV_Coil_Architect_Pro_v1.1.0_Full.zip` and extract to any folder (e.g., `D:\Coil_Architect_Pro` or Desktop);
 3. **Run**:
    Double-click `Coil-Architect-Pro.exe` to launch the workstation in milliseconds;
 4. **Desktop Shortcut (Recommended)**:
@@ -191,7 +288,28 @@ Coil-Architect Pro is engineered as a **completely standalone, green portable de
 > 📌 **System Requirements**:
 > - **Operating System**: Windows 10 / Windows 11 (64-bit)
 > - **Hardware**: Intel Core i3 or equivalent / 4GB RAM / 300MB available storage
-> - **Display**: Supports standard FHD ($1920 \times 1080$) and 2K/4K high-DPI displays (125%, 150%, 200% scaling adaptive with crisp vector assets)
+> - **Display**: Supports standard FHD (1920 × 1080) and 2K/4K high-DPI displays (125%, 150%, 200% scaling adaptive with crisp vector assets)
+
+---
+
+## 🤝 Industry Partner & Acknowledgements
+
+<div align="center">
+  <img src="docs/images/huaye_logo.png" alt="HUAYE Official Logo" width="160" />
+  <br>
+  <b>Special Wire Technical Partner: Hubei Zhongke Huaye New Material Technology Co., Ltd. (HUAYE®)</b>
+</div>
+
+<br>
+
+We express our sincere gratitude to **HUAYE® (华冶)** for their dedicated technical collaboration and authoritative support in the development of ANSV Coil-Architect Pro!
+
+As China's leading benchmark manufacturer of ultra-fine magnet wire and specialty precision winding solutions, HUAYE provides this workstation with authoritative factory specifications, empirical verification datasets, and advanced micro-actuator magnet wire solutions (including high-purity oxygen-free copper and composite self-bonding wires).
+
+Together, we eliminate the data disconnect between electromagnetic simulation and volume production:
+- **Direct Factory Precision Injection**: Ensures every gauge, outer diameter, and kilometer resistance value evaluated in the workstation matches HUAYE shop-floor delivery quality with zero deviation;
+- **Advanced Engineering Synergy**: Jointly tackling micro-scale resin flow and ultra-low DCR optimization for space-constrained smartphone camera OIS/AFM voice coils and linear resonant actuators (LRA);
+- **Seamless Fast-Track Prototyping**: Engineering designs directly map to HUAYE stock standards or rapid-turnaround custom fabrication, eliminating prototype scrappage and accelerating commercialization.
 
 ---
 
@@ -202,15 +320,15 @@ Coil-Architect Pro is engineered as a **completely standalone, green portable de
 Every first launch includes an automatic **7-day full-feature trial evaluation** with zero export or calculation restrictions. For ongoing R&D and production deployment, the following subscription and perpetual tiers are available:
 
 > 🔥 **Limited-Time 20% OFF Launch Promotion**:  
-> Contact our engineering team today to receive an immediate **20% direct discount** on all commercial tiers (Annual Commercial Tier saves $180, available at **$719 / ¥4,680**)!
+> Contact our engineering team today to receive an immediate **20% direct discount** on all commercial tiers (Annual Commercial Tier saves USD 180, available at **USD 719 / ¥4,680**)!
 
 | Licensing Tier | Term / Mode | Official Standard | 🔥 Limited-Time 20% OFF | Target Applications & Included Benefits |
 | :--- | :--- | :--- | :--- | :--- |
 | 🆓 **Evaluation Trial** | 7 Days (Auto-activated) | **Free** | **Free** | Zero-barrier evaluation of physics accuracy and export capabilities |
-| ⚡ **Quarterly Tier** | 3 Months (90 Days) | $349 (¥2,180) | **$279** / seat `(¥1,744)` | **Short-term R&D sprints / EVT-DVT prototyping**<br>Consulting support, single-project bidding, and rapid verification |
-| 🌟 **Annual Commercial**<br>*(Most Popular)* | 1 Year (365 Days) | $899 (¥5,800) | **$719** / seat `(¥4,680)`<br>*(Save $180)* | **R&D departments & actuator engineering teams**<br>Full multi-physics suite, priority 1-on-1 support, free OTA updates |
-| 🛡️ **Perpetual Offline** | Perpetual (Lifetime) | $2,699 (¥16,800) | **$2,159** / seat `(¥13,440)`<br>*(Save $540)* | **Confidential labs / secure intranet workstations**<br>Perpetual offline node-locked license, includes 1-year maintenance |
-| 🌐 **Enterprise Multi-Seat** | 3~5 Floating Nodes | From $4,500/yr | **Custom Negotiation** | **Team collaboration / Multi-site production line linkage**<br>Private server synchronization, benchmark database, custom training |
+| ⚡ **Quarterly Tier** | 3 Months (90 Days) | USD 349 (¥2,180) | **USD 279** / seat (¥1,744) | **Short-term R&D sprints / EVT-DVT prototyping**<br>Consulting support, single-project bidding, and rapid verification |
+| 🌟 **Annual Commercial**<br>*(Most Popular)* | 1 Year (365 Days) | USD 899 (¥5,800) | **USD 719** / seat (¥4,680)<br>*(Save USD 180)* | **R&D departments & actuator engineering teams**<br>Full multi-physics suite, priority 1-on-1 support, free OTA updates |
+| 🛡️ **Perpetual Offline** | Perpetual (Lifetime) | USD 2,699 (¥16,800) | **USD 2,159** / seat (¥13,440)<br>*(Save USD 540)* | **Confidential labs / secure intranet workstations**<br>Perpetual offline node-locked license, includes 1-year maintenance |
+| 🌐 **Enterprise Multi-Seat** | 3~5 Floating Nodes | From USD 4,500/yr | **Custom Negotiation** | **Team collaboration / Multi-site production line linkage**<br>Private server synchronization, benchmark database, custom training |
 
 ---
 
