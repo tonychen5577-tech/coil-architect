@@ -21,7 +21,7 @@
   <b>No heavy general-purpose FEA overhead — Dedicated strictly to micro coil physics: enter physical envelope constraints and target resistance to analytically solve optimal winding configurations in milliseconds.</b>
 </p>
 
-[📥 Download & Quick Start](#-download--quick-start) • [💡 Why Coil-Architect Pro?](#-why-coil-architect-pro-engineering-pain-points) • [📁 Proprietary .ansvcoil Project Format](#-proprietary-ansvcoil-project-files) • [⚡ Key Features](#-key-features) • [🤝 Industry Partner](#-industry-partner--acknowledgements) • [🌐 Bilingual Switcher](#-bilingual-switcher-chinese--english) • [🌀 Supported 4 Coil Topologies](#-supported-4-industrial-micro-coil-topologies) • [🔑 Licensing & Services](#-commercial-licensing--engineering-services) • [📬 Contact Us](#-technical-support--contact-channels)
+[📥 Download & Quick Start](#-download--quick-start) • [💡 Why Coil-Architect Pro?](#-why-coil-architect-pro-engineering-pain-points) • [📁 Proprietary .ansvcoil Project Format](#-proprietary-ansvcoil-project-files) • [⚡ Key Features](#-key-features) • [🌐 Bilingual Switcher](#-bilingual-switcher-chinese--english) • [🌀 Supported 4 Coil Topologies](#-supported-4-industrial-micro-coil-topologies) • [🔑 Licensing & Services](#-commercial-licensing--engineering-services) • [📬 Contact Us](#-technical-support--contact-channels)
 
 </div>
 
@@ -126,20 +126,20 @@ The solver kernel is built upon closed-form analytical geometric integration and
   <em>Figure 4: Horizontal Scheme Comparison & Engineering Review Matrix (Pop-out window mode · Frozen scheme locking · Baseline delta tracking & One-click parameter restoration)</em>
 </p>
 
-### 6. Huaye Industrial Wire Catalog & Oxygen-Free Copper (OFC) Customization
-To seamlessly bridge conceptual coil design with shop-floor manufacturing, Coil-Architect Pro integrates the comprehensive **Huaye Wire Catalog**, featuring a dedicated wide modal picker and synchronized parameter constraints:
+### 6. ANSV Industrial Wire Catalog & Oxygen-Free Copper (OFC) Selection
+To seamlessly bridge conceptual coil design with shop-floor manufacturing, Coil-Architect Pro integrates the comprehensive **ANSV Wire Catalog**, featuring a dedicated wide modal picker and synchronized parameter constraints:
 - **Comprehensive 4 Manufacturer Parameters**: Across the 920×580 modal dialog, engineers can inspect nominal bare diameter d (mm), maximum finished outer diameter D_max (mm), 20°C DC resistance R_km (Ω/km), and length-to-weight ratio L_km/kg (km/kg), complete with global wheel scrolling and instant keyword filtering;
 - **3 Native Material Series**:
-  1. **Standard Pure Copper** (69 gauges · Huaye empirical factory baseline for general electromagnetic applications);
-  2. **Custom Oxygen-Free Copper (OFC)** (69 gauges · High-purity annealed state, tailored for ultra-low DCR micro actuators, reaching 101.7% IACS conductivity, reducing resistance by ~0.85% while fully preserving standard drawing dies and outer diameters);
+  1. **Standard Pure Copper** (69 gauges · ANSV empirical industrial baseline for general electromagnetic applications);
+  2. **Oxygen-Free Copper (OFC)** (69 gauges · High-purity annealed state, tailored for ultra-low DCR micro actuators, reaching 101.7% IACS conductivity, reducing resistance by ~0.85% while fully preserving standard drawing dies and outer diameters);
   3. **15% Copper-Clad Aluminum (CCAW)** (79 gauges · Lightweight empirical specification, reducing moving mass by 59%);
-- **1-Click Seamless Copper Grade Comparison**: Once a Huaye copper wire is active, the conductor grade selector remains open, allowing engineers to toggle between Standard Copper and Custom OFC directly on the main window. This instantly updates coil DCR (e.g. from 7.073 Ω down to 7.013 Ω) and Joule heating without tedious re-customization, backed by active guardrails against incompatible aluminum mold mixing.
+- **1-Click Seamless Copper Grade Comparison**: Once an ANSV copper wire is active, the conductor grade selector remains open, allowing engineers to toggle between Standard Copper and OFC directly on the main window. This instantly updates coil DCR (e.g. from 7.073 Ω down to 7.013 Ω) and Joule heating without tedious re-customization, backed by active guardrails against incompatible aluminum mold mixing.
 
-### 7. Decoupled Dual-Baseline Weight Model & Huaye Empirical Cured Coating Densities
+### 7. Decoupled Dual-Baseline Weight Model & Empirical Cured Coating Densities
 In high-precision micro-actuators and audio voice coils, micro-gram enamel film mass dictates the resonant frequency F₀. Coil-Architect Pro eliminates coarse heuristics with a decoupled physics engine:
 - **Factory Metric Audit**: Manufacturer tables (KM/KG) denote **nominal bare conductor weight**, historically omitting insulation mass;
 - **Decoupled Weight Accounting Architecture**: The physics engine computes the bare conductor mass and the micro-scale insulation/bonding coating mass via two independent volumetric integrations, eliminating weight distortions from crude single-density approximations;
-- **Proprietary Multi-Coating Baked Density Engine**: The solver embeds Huaye's empirical baked physical parameters across diverse resin systems (including polyurethane UEW, polyester PEW, polyesterimide EIW, polyamideimide AIW, polyimide PIW, and specialized thermo-bondable adhesives SB). While safeguarding proprietary manufacturing formulations, the system dynamically couples the appropriate physical coefficients to guarantee the highest industry accuracy for moving mass estimation;
+- **Proprietary Multi-Coating Baked Density Engine**: The solver embeds ANSV empirical baked physical parameters across diverse resin systems (including polyurethane UEW, polyester PEW, polyesterimide EIW, polyamideimide AIW, polyimide PIW, and specialized thermo-bondable adhesives SB), dynamically coupling the appropriate physical coefficients to guarantee high accuracy for moving mass estimation;
 - **Weight Metric Transparency**: Hovering over the Weight card reveals exact breakdowns: Conductor Net Mass, Enamel/Bonding Net Mass, percentage ratios, and true Finished Wire Ratio (Finished KM/KG).
 
 ### 8. 1UEW Standard vs. 1UEW-SB Self-Bonding Engineering Guide
@@ -164,12 +164,12 @@ To support designs spanning from micro-VCMs to high-power solenoids, parameter b
 - **Drive Capabilities**: Current up to **20,000 mA (20 A)**, voltage limit **0.1 ~ 120 V**;
 - **UI Ergonomics**: Slider spinbox widths enlarged to comfortably host 4-5 digit turns and high-precision micro-inch decimals without clipping.
 
-### 10. Huaye Flat Wire & Square Wire Industrial Standards Architecture
+### 10. ANSV Flat Wire & Square Wire Industrial Standards Architecture
 To meet the stringent space-filling factor demands of periscope VCMs, high-thrust voice coil actuators, and ultra-thin flat motors, the physics engine features an overhauled standard for shaped wires:
 - **Strict 2D Orthogonal Matrix Packing (N = i × j)**: Replaces invalid hexagonal close-packing (HCP) assumptions for rectangular wire with strict orthogonal grid layouts across radial layers i and axial turns j, achieving sub-micron accuracy for bobbin-less self-bonding slot fill and physical envelope predictions;
-- **Huaye Automated Tiered Corner Radius (R)**:
+- **ANSV Automated Tiered Corner Radius (R)**:
   1. **High Aspect Ratio Thin Flat Wire** (W/H ≥ 2.5, e.g., 0.06 × 0.25, 0.08 × 0.35): Narrow edge automatically designated as fully rounded (R = H / 2);
-  2. **Square & Standard Rectangular Wire** (W/H < 2.5, e.g., 0.07 × 0.07 → R = 0.020 mm, 0.45 × 0.45 → R = 0.040 mm): Automatically matches Huaye optimal enamelling corner radius;
+  2. **Square & Standard Rectangular Wire** (W/H < 2.5, e.g., 0.07 × 0.07 → R = 0.020 mm, 0.45 × 0.45 → R = 0.040 mm): Automatically matches optimal enamelling corner radius;
 - **<0.020mm Sharp Corner Thinning (Laplace Effect) Breakdown Voltage Derating Warning**:
   During shaped wire enamelling, when corner radius R < 0.020 mm, Laplace surface tension forces liquid enamel away from corners toward flat surfaces, severely thinning enamel at the 4 corners (down to only 20%~30% nominal thickness) while electric field stress peaks. The engine applies an exact physical derating law:
   $$
@@ -181,13 +181,13 @@ $$
 - **Rigorous Wheeler Coil Inductance Metric Factor Conversion**: Corrects metric-to-imperial conversion constants (× 0.03937) for multi-layer air-core coils, aligning with standard LCR meter measurements.
 
 <p align="center">
-  <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="Huaye Flat Wire & Square Wire Standards with Corner Thinning Warning" width="95%" />
+  <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="ANSV Flat Wire & Square Wire Standards with Corner Thinning Warning" width="95%" />
   <br>
-  <em>Figure 6: Huaye Shaped Wire Industrial Standards — Orthogonal matrix packing, dual dimension inputs, and active <0.020mm sharp corner thinning breakdown voltage derating warning</em>
+  <em>Figure 6: ANSV Shaped Wire Industrial Standards — Orthogonal matrix packing, dual dimension inputs, and active <0.020mm sharp corner thinning breakdown voltage derating warning</em>
 </p>
 
 ### 11. Multi-Vendor Custom Wire Catalog & Bi-directional Derivation
-- **Pre-seeded Top Magnet Wire Brands**: Standardized alphabetical pinyin ordering: **Hengya (恒亚电工), Elektrisola (益利素勒), Huaye (中科华冶), Jingwei (中山精微)**;
+- **Pre-seeded Top Magnet Wire Brands**: Standardized alphabetical pinyin ordering: **Hengya (恒亚电工), Elektrisola (益利素勒), ANSV Standard (ANSV 标准), Jingwei (中山精微)**;
 - **Complete Factory Specifications**: Vendor, model, spec name, nominal bare diameter, maximum outer diameter, factory meter resistance (Ω/m @ 20°C), breakdown voltage (V), elongation (%), copper conductivity (% IACS), weight ratio (m/kg), density, and process notes;
 - **Bi-directional Electrical Derivation Engine**: Automatically calculates true copper conductivity (% IACS) from factory meter resistance (Ω/m), and vice versa, allowing flexible input and mutual cross-validation;
 - **Full Conformity to GB Metric Standards**: Standardized units across meters (m), millimeters (mm), and kilograms (kg).
@@ -289,27 +289,6 @@ Coil-Architect Pro is engineered as a **completely standalone, green portable de
 > - **Operating System**: Windows 10 / Windows 11 (64-bit)
 > - **Hardware**: Intel Core i3 or equivalent / 4GB RAM / 300MB available storage
 > - **Display**: Supports standard FHD (1920 × 1080) and 2K/4K high-DPI displays (125%, 150%, 200% scaling adaptive with crisp vector assets)
-
----
-
-## 🤝 Industry Partner & Acknowledgements
-
-<div align="center">
-  <img src="docs/images/huaye_logo.png" alt="HUAYE Official Logo" width="160" />
-  <br>
-  <b>Special Wire Technical Partner: Hubei Zhongke Huaye New Material Technology Co., Ltd. (HUAYE®)</b>
-</div>
-
-<br>
-
-We express our sincere gratitude to **HUAYE® (华冶)** for their dedicated technical collaboration and authoritative support in the development of ANSV Coil-Architect Pro!
-
-As China's leading benchmark manufacturer of ultra-fine magnet wire and specialty precision winding solutions, HUAYE provides this workstation with authoritative factory specifications, empirical verification datasets, and advanced micro-actuator magnet wire solutions (including high-purity oxygen-free copper and composite self-bonding wires).
-
-Together, we eliminate the data disconnect between electromagnetic simulation and volume production:
-- **Direct Factory Precision Injection**: Ensures every gauge, outer diameter, and kilometer resistance value evaluated in the workstation matches HUAYE shop-floor delivery quality with zero deviation;
-- **Advanced Engineering Synergy**: Jointly tackling micro-scale resin flow and ultra-low DCR optimization for space-constrained smartphone camera OIS/AFM voice coils and linear resonant actuators (LRA);
-- **Seamless Fast-Track Prototyping**: Engineering designs directly map to HUAYE stock standards or rapid-turnaround custom fabrication, eliminating prototype scrappage and accelerating commercialization.
 
 ---
 
