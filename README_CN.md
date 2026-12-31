@@ -123,9 +123,9 @@
     $$\text{BDV}_{\text{eff}} = \text{BDV}_{\text{nom}} \times \max\left(0.40, \left(\frac{R}{0.020}\right)^{0.6}\right)$$
 
 <p align="center">
-  <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="ANSV 异形扁线/方线工艺标准与尖角缩漆耐压预警" width="95%" />
+  <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="ANSV 工业标准线材库" width="95%" />
   <br>
-  <em>图 3：异形扁线/方线正交矩阵密排、双输入外径公差与尖角缩漆耐压折减预警</em>
+  <em>图 3：ANSV 工业标准线材库 — 纯铜、OFC 与 CCAW 选型及模糊检索</em>
 </p>
 
 ### 3.4 多厂商自定义线材库与国标双向推导
