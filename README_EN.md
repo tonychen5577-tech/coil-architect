@@ -1,13 +1,17 @@
 <div align="center">
 
 <p align="right">
-  <b>Language:</b>
-  <a href="https://ansv.net/manuals/coil-architect-pro/en"><b>🇬🇧 English</b></a> |
-  <a href="https://ansv.net/manuals/coil-architect-pro/zh">🇨🇳 简体中文</a> |
-  <a href="https://ansv.net/manuals/coil-architect-pro/zh-tw">🇹🇼 繁體中文</a> |
-  <a href="https://ansv.net/manuals/coil-architect-pro/ja">🇯🇵 日本語</a> |
-  <a href="https://ansv.net/manuals/coil-architect-pro/ko">🇰🇷 한국어</a> |
-  <a href="https://ansv.net/manuals/coil-architect-pro/de">🇩🇪 Deutsch</a>
+  <b>README:</b>
+  <a href="README.md"><b>🇬🇧 English</b></a> |
+  <a href="README_CN.md">🇨🇳 简体中文</a>
+  <br/>
+  <b>📖 Online Manual (ansv.net):</b>
+  <a href="https://ansv.net/manuals/coil-architect-pro/en">English</a> |
+  <a href="https://ansv.net/manuals/coil-architect-pro/zh">简体中文</a> |
+  <a href="https://ansv.net/manuals/coil-architect-pro/zh-tw">繁體中文</a> |
+  <a href="https://ansv.net/manuals/coil-architect-pro/ja">日本語</a> |
+  <a href="https://ansv.net/manuals/coil-architect-pro/ko">한국어</a> |
+  <a href="https://ansv.net/manuals/coil-architect-pro/de">Deutsch</a>
 </p>
 
 <img src="docs/images/ansv_logo.png" alt="ANSV Official Logo" width="128" />
