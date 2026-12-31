@@ -120,7 +120,10 @@
 - **自动分级 R 角与尖角缩漆（`< 0.020 mm`）耐压预警**：
   - 大宽厚比超薄扁线（`W/H ≥ 2.5`）窄边自动判定为全圆边（`R = H/2`）；常规扁线与方线自动匹配流平圆角。
   - 当圆角 `R < 0.020 mm` 时，表面张力会导致四角缩漆变薄与电场集中，引擎按折减公式自动触发【尖角缩漆预警】：
-    $$\text{BDV}_{\text{eff}} = \text{BDV}_{\text{nom}} \times \max\left(0.40, \left(\frac{R}{0.020}\right)^{0.6}\right)$$
+
+```math
+\mathrm{BDV}_{\mathrm{eff}} = \mathrm{BDV}_{\mathrm{nom}} \times \max\left(0.40,\ \left(\frac{R}{0.020}\right)^{0.6}\right)
+```
 
 <p align="center">
   <img src="docs/images/flat_wire_huaye_standards_preview.png" alt="ANSV 工业标准线材库" width="95%" />

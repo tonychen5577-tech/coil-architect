@@ -120,7 +120,10 @@ Designed for high fill-factor periscope VCMs and flat actuators:
 - **Automatic Corner Radius & `< 0.020 mm` Corner Thinning Warning**:
   - High-aspect-ratio flat wires (`W/H ≥ 2.5`) automatically use full-radius narrow edges (`R = H/2`); square and standard flat wires receive optimal leveling radii.
   - When `R < 0.020 mm`, surface tension thins the enamel at sharp corners and concentrates electric stress. The solver triggers a **Corner Thinning BDV Warning** using:
-    $$\text{BDV}_{\text{eff}} = \text{BDV}_{\text{nom}} \times \max\left(0.40, \left(\frac{R}{0.020}\right)^{0.6}\right)$$
+
+```math
+\mathrm{BDV}_{\mathrm{eff}} = \mathrm{BDV}_{\mathrm{nom}} \times \max\left(0.40,\ \left(\frac{R}{0.020}\right)^{0.6}\right)
+```
 
 <p align="center">
   <img src="docs/images/en/flat_wire_huaye_standards_preview.png" alt="ANSV Standard Wire Catalog" width="95%" />
